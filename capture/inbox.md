@@ -1,5 +1,25 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-11-28 — P2r bridge test frozen
+
+P2r is frozen. Its plan and its code are locked together before any pairfam data has arrived (`donors/pairfam_data/` still doesn't exist).
+
+- **The lock:** `~/private_field/family/donors/fusion/prereg_pairfam_p2r.sha256` holds fingerprints for the test script, its tests, the two shared files it uses, and the plan text itself. All five check OK, and so do the original locked files.
+- **The plan:** `~/private_field/family/theory/PREREG_PAIRFAM_P2R.md` is now marked FROZEN 2026-11-28, with your word recorded.
+- **Memory:** I've noted the freeze for future sessions.
+
+When the GESIS data arrives:
+1. Write the code that turns the raw files into the two tables (`parent_waves.tsv` and the new `separated_waves.tsv`), marked as written after the freeze.
+2. Check every variable against the codebook.
+3. Count group sizes, without looking at any outcomes.
+4. Run the locked tests.
+
+The P2r run also checks itself: its unmatched gap must equal the old P2a result. If it doesn't, the table-building code has a bug, and it gets fixed before either result is read.
+
+*context: the 11-26 "gaps in datasets" note asked for P2 to be recast as a test of the merged-data bet (court adds nothing once shared circumstances are known); the pairfam plan had frozen without it, so the recast became a separate addendum, built, tested on synthetic data and frozen on John's word (two-sided bar 5, no time-since-separation key, wide interval = no pass).*
+
+---
+
 ## 2026-11-27 — marketing tree, backups
 
 I committed and pushed `dell_linux_backup` and `RESTORE.md` to sys_adm (`f114ce4`). Only `site_watch`, which isn't mine, is still untracked there.
