@@ -1,2 +1,17 @@
 drafts/
 backups/
+# loose local files (2026-11-30 cleanup): editor folders, PDF/HTML exports of tracked .md, outside-tool notes, scratch
+.obsidian/
+.claude/
+*.pdf
+html_save/
+PILLARS_SUMMARY.html
+FABRIC.claude.tree.txt
+FABRIC_FLOW.gemini.md
+FABRIC_FLOW.notebooklm.md
+FABRIC_FLOW_Gemini_suggestions.md
+pplx.suggested_bullets_doc.json
+it
+claude_theory/
+project_operators.md
+# llm: claude-opus-5-5 | 2026-11-30 | pillars/.gitignore | ignore loose local files (editor folders, exports, outside-tool notes, scratch)
