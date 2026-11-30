@@ -1,5 +1,17 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-11-30 — repo cleanup pushed
+
+All four are pushed: vivify-operators, dist_files, sys_adm and pillars. Each one now matches GitHub.
+
+Still waiting for your eye:
+- **vivify-operators:** the 13 held-back session summaries.
+- **star-bridge:** the February work.
+
+*context: closing a session that checked the laptop after a forced reboot, sent GESIS a follow-up with the licence's new third-party-data lines, built the pairfam adapter and tested it on synthetic data, refreshed the Canadian case law, and cleaned up uncommitted work across the repos.*
+
+---
+
 ## 2026-11-28 — P2r bridge test frozen
 
 P2r is frozen. Its plan and its code are locked together before any pairfam data has arrived (`donors/pairfam_data/` still doesn't exist).
