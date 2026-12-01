@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-11-30 — data sealed, NFN requested
+
+The helper scripts that run a second assistant on this laptop now have tracked source copies in a private admin repo, with a short README. The live copies stay where they run. Before committing, I searched the copies for keys, tokens and passwords and found none. If a live script changes, copy it back and commit.
+
+(Account-setup details from the original reply are left out: this inbox is public.)
+
+*context: closing a session that moved survey data to encrypted-at-rest storage (unlocked only for analysis runs, never on backup drives), requested all three waves of the Dutch New Families study through DANS, and tracked the helper-account scripts in git.*
+
+---
+
 ## 2026-11-30 — repo cleanup pushed
 
 All four are pushed: vivify-operators, dist_files, sys_adm and pillars. Each one now matches GitHub.
