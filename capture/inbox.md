@@ -1,5 +1,28 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — depth milestone closed
+
+The depth milestone is closed, with a findings page.
+
+New Brunswick appeals, read from the court's own published judgments:
+- 2019 NBCA 63: a 12-year-old's Voice of the Child assessment ("very emphatic about not wanting to move") stopped her mother's move to Washington.
+- 2024 NBCA 31: a mother moved with a 19-month-old into her own parents' house, and the "temporary" order lasted six years. By the final hearing, the status quo was the decision.
+- 2025 NBCA 78: a father's primary care was set aside because the trial judge did not engage with family violence, including the child's reported disclosure of being hit. New hearing.
+
+What the findings page says (19 accounts, 4 countries: Netherlands, England and Wales, New Zealand, Canada):
+- Agree: distance thins ties with the non-resident parent, and that parent's family recedes with them. Accounts, Stevenson et al. 2018, Bakker & Mulder 2013 and Mulder 2018 point the same way.
+- Disagree: timing (children who say they adjusted at 12, against harm measured at 15-19); care reversals (one research line against the New Zealand breakdowns); the child's voice, where the same kind of report blocked one move, enabled another and was set aside in a third. The voice changes with the carrier.
+- Never asked by surveys: the cost of contact, the carried tie, the carried voice, interim orders that become the outcome, moves toward one's own family, aunts, uncles and half-siblings.
+- What each side of the relocation argument leaves out, for "move" and for "stay", including that neither asks who carried the child's voice.
+- The unseen part: survey response around 39%, a frozen dropout check, published decisions as a 1-2% tail, no child's own account at the time of the decision.
+- Instrument checks: the conflict reader against a hand reading, a gatekeeping lens tested by a blind second reader, and a role-reversal test with no gender effect found.
+
+Still open: the conflict reader on the 3 New Brunswick accounts; a person's check of a sample of readings (none has been checked by a human yet); the survey data that leads to the next milestone.
+
+*context: closing the depth milestone, which reads public accounts of separation (court decisions, young people's own writing, interview studies) against survey research on relocation, without taking a side for or against moves.*
+
+---
+
 ## 2026-12-02 — data requests out
 
 no issues as I check my mail
