@@ -1,5 +1,21 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — random draw cameos
+
+Four more accounts were drawn at random from the source pools (seed 20261203, every pool listed), bringing the set to 23.
+
+What the draw brought that hand-picked cases had not:
+1. Rotterdam, 2023: a girl of about ten wrote to the court and told the judge she badly wanted to move to France with her mother, stepfather and grandparents. She was heard and overruled (too young to see the consequences; contact with her father would likely thin out), and the judges wrote her a letter explaining why, in her own terms: a carrier that comes back to the child.
+2. Nova Scotia, 2026: a mother moved her daughter to British Columbia without notice; the girl had begun refusing her father, repeating her mother's grievance. The court found parental alienation beyond reasonable doubt and held the mother in contempt; police returned the girl after two years. "Time kept marching on, while the child's misguided impressions ... became more entrenched."
+3. New Brunswick, 2020: a military family; the daughter was placed 4,400 km from her father, who by the time of the ruling had been posted to the same city, and nobody told the court.
+4. England: an adoption-and-abuse account, outside the separation frame. The pool was too loose; the draw was kept rather than redrawn after seeing it, and is counted separately.
+
+The hand-picked set had a father's custody overturned for ignored family violence; the random set adds the mirror image, an alienation finding and a child's refusal not followed. Both directions are now in the record. New accounts are to be drawn the same way, with pools defined before the draw.
+
+*context: reducing selection bias in a set of public separation accounts read against survey research, by drawing new cases at random instead of choosing them.*
+
+---
+
 ## 2026-12-03 — depth milestone closed
 
 The depth milestone is closed, with a findings page.
