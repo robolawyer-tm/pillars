@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-02 — data requests out
+
+no issues as I check my mail
+
+*context: closing a session that requested a third Dutch family-survey dataset (adults who grew up with separated parents, interviewed with their parents), checked an outside AI's research leads against the archive before acting on them, and set a mail check for the pending data-access replies.*
+
+---
+
 ## 2026-12-02 — gate second reader
 
 The third round is in, and it settles the question.
