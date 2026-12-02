@@ -1,5 +1,19 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-02 — gate second reader
+
+The third round is in, and it settles the question.
+
+Main restrictor: 12 of 16 agree (75%), kappa 0.64, exactly as in round two. Two different models reliably agree on who narrows a child's channel to the other household, and for both of them that is most often a parent (7 of 16 accounts each). The disagreements are mostly the second reader naming the child, such as a girl who stopped sleeping at her father's, or a reluctant "thirty minutes".
+
+Main facilitator: 8 of 16 (50%), kappa 0.33, worse than before. The second reader counts a court order that fixes contact, a child who kept up with her grandparents, or a child who went back to a parent; the first reader counted only someone deliberately carrying or opening the channel. Three rounds did not close that gap, so "who keeps it open" is not a single readable thing in these accounts.
+
+The restrictor stays as a field on each account, with both readings, but does not become an operator coordinate (75% is under the 8-in-10 bar). The facilitator is dropped as a reading and kept as free-text notes. No fourth round: more rounds would start tuning the definition to the reader instead of the accounts. Three runs cost about 51,000 tokens.
+
+*context: testing a "gatekeeping" lens drawn from Dutch family sociology (Koster, Poortman et al.) on 16 public accounts of separation, with a second, blind AI reader, before deciding whether it earns a place among the operators.*
+
+---
+
 ## 2026-11-30 — data sealed, NFN requested
 
 The helper scripts that run a second assistant on this laptop now have tracked source copies in a private admin repo, with a short README. The live copies stay where they run. Before committing, I searched the copies for keys, tokens and passwords and found none. If a live script changes, copy it back and commit.
