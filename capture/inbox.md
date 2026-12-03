@@ -1,5 +1,33 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — SIN'98 three tests
+
+SIN'98 is opened, run and re-sealed. All three tests held at the 5-point bar under the frozen plan, and every alternative cut-off in the grid held too.
+
+| Test | Comparison | Contact "a few times a year or less" | Gap |
+|---|---|---|---|
+| S1 Distance | Child an hour or more away vs under 30 minutes | More often when far | **+20.5 points** (range 9.5 to 31.6) |
+| S2 Blocked visits | Parent says the ex obstructed visits vs not | More often when obstructed | **+19.2 points** (range 8.6 to 30.5) |
+| S3 In-laws | Children lived with the respondent vs with the ex | Monthly contact with former in-laws more often when the children were with the respondent | **+16.7 points** (range 10.1 to 23.2) |
+
+The ranges are 95% confidence intervals.
+
+- **Blocking isn't just distance:** among near children only, the obstruction gap is still +21.6. When the ex turned the children against the parent, the gap is +28.7. Neither of those had a bar set in advance.
+- **This is mostly fathers' accounts:** fathers alone hold for S1 and S2. Too few mothers live apart from a child to judge them on S1 or S2, and too few fathers kept the children for a solid S3.
+- **Distance replicates in a second country:** the far-move result from pairfam, where far moves thin father contact, shows up in Dutch data from 1998.
+- **The width measure for the gate:** the restriction the cameos showed now has a survey number behind it.
+- **The limits:** this is one parent's account of the ex, taken at one point in time. Rare contact could also cause obstruction, not only follow from it.
+
+**Changes from the plan, recorded:**
+- The 2002 file stores its year as "19:2", which the reader rejected. I patched the year to 2002 in a copy only.
+- 60 of 2,376 children (2.5%) had a separation answer but no entry in the children list. As the plan says, I dropped them rather than recoding them.
+
+Only the summary numbers sit outside the encrypted store on the laptop.
+
+*context: the SIN'98 Dutch divorce survey (open data, 1998) was planned, frozen, opened and run in one session while waiting on the restricted European datasets.*
+
+---
+
 ## 2026-12-03 — inbox index
 
 The capture log now has a generated index, capture/INDEX.md: all entries grouped into eight threads (milestones and findings, survey data and access, public accounts, instrument checks and bias, theory and concepts, writing and outreach, tooling, other) and counted by month, each with its first sentence and a link to the full entry. It is rebuilt with `python3 make_inbox_index.py`; `--check` lists entries with words that deserve a privacy look before anything is shared.
