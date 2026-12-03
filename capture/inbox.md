@@ -14,7 +14,7 @@ The ranges are 95% confidence intervals.
 
 - **Blocking isn't just distance:** among near children only, the obstruction gap is still +21.6. When the ex turned the children against the parent, the gap is +28.7. Neither of those had a bar set in advance.
 - **This is mostly fathers' accounts:** fathers alone hold for S1 and S2. Too few mothers live apart from a child to judge them on S1 or S2, and too few fathers kept the children for a solid S3.
-- **Distance replicates in a second country:** the far-move result from pairfam, where far moves thin father contact, shows up in Dutch data from 1998.
+- **Distance replicates in a second country:** the far-move result from the US survey NLSCY-A (N1, where far moves thin father contact) shows up in Dutch data from 1998.
 - **The width measure for the gate:** the restriction the cameos showed now has a survey number behind it.
 - **The limits:** this is one parent's account of the ex, taken at one point in time. Rare contact could also cause obstruction, not only follow from it.
 
