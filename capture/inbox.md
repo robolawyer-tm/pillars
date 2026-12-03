@@ -1,5 +1,25 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — operator on remaining cameos
+
+All 23 cameos now have both a hand reading by Claude and a conflict-operator reading. On the last 7, the two agree less often than on the first 16:
+
+| Coordinate | These 7 | First 16 |
+|---|---|---|
+| Behaviour (positioning, escalating, suppression…) | 4/7 | 10/16 |
+| Window (forming, open, closed…) | **2/7** | 12/16 |
+| Escalation phase | 5/7 | 9/16 |
+| Counter-force (declining, taken up, none…) | 4/7 | 12/16 |
+
+- Most of the drop comes from one difference in how the two readings treat a court refusing a move. In 2019 NBCA 63 and RBROT 3103, the hand reading says the conflict is still forming and the court is pushing back against the move ("declining"). The operator reads the conflict as closed and contained, with nothing pushing back. That accounts for 4 of the disagreements, so it is a real difference in how the two read courts, not random noise.
+- 2025 NBCA 78, the family-violence appeal: the operator again reads it calmer ("early" against the hand reading's "threshold"), matching the earlier pattern.
+- 2020 NBCA 19, the military postings case: for once the operator reads it hotter ("suppression, early" against "positioning, none").
+- With 7 cameos and one vote per reading, none of this is a solid rate. Neither reading has been checked by a person, which is still the open step.
+
+*context: the conflict operator ran on the 7 cameos added after the first run (4 New Brunswick appeals, 2 random-draw decisions, 1 random-draw account), and its readings were compared with Claude's hand readings.*
+
+---
+
 ## 2026-12-03 — SIN'98 three tests
 
 SIN'98 is opened, run and re-sealed. All three tests held at the 5-point bar under the frozen plan, and every alternative cut-off in the grid held too.
