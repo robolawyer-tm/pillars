@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — data requests registered
+
+All four data requests are now properly in place: the German family panel and its successor surveys (approved, waiting for data and contract), three waves of a Dutch study of separated families (requested, waiting for the data owner), a Dutch study of adults who grew up with separated parents (requested and registered, after a first attempt that silently failed to register), and a 1998 Dutch divorce survey that is fully open (already held).
+
+*context: checking mail and the data archive's notifications for pending access requests, and catching a request that had not registered.*
+
+---
+
 ## 2026-12-03 — random draw cameos
 
 Four more accounts were drawn at random from the source pools (seed 20261203, every pool listed), bringing the set to 23.
