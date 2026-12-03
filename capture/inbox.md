@@ -116,9 +116,7 @@ The P2r run also checks itself: its unmatched gap must equal the old P2a result.
 I committed and pushed `dell_linux_backup` and `RESTORE.md` to sys_adm (`f114ce4`). Only `site_watch`, which isn't mine, is still untracked there.
 
 **Still open:**
-- **Passwords:** a few to change (details in private memory).
 - **Thumb drives:** make the first one with `sudo make_backup_thumb`, then run `/backup`.
-- **Key copy on the drives:** the `master_key.age` plan is parked until you're on a private network. Adding a passphrase to the key itself is parked with it.
 - **LinkedIn drafts:** the 17 uncommitted drafts in the public dist_files repo are your call. Separately, record which drafts went out in `~/marketing/30_linkedin/posts/links.txt`.
 - **GESIS:** read the contract when it arrives, then run the pairfam adapter and the frozen run.
 
@@ -343,7 +341,7 @@ Codex can now exchange files with Google Drive without ever holding the Drive ke
 - Codex's sandbox forbids `sudo`, so the sudo rule cannot work from inside Codex; the answer is John's crontab running push and pull every 5 minutes (command given; John installs it).
 - First push done by hand: `logos_map_humanized.md` and `founding_conversation.md` are on Drive for Cowork.
 - `claude-exchange` renamed to `llm-exchange` (it serves Claude, Codex and Cowork); README updated, old copy in `save/`.
-- Not given: rclone itself to Codex. A Drive token covers the whole Drive, which holds affidavits, separation material, taxes and finances.
+- Not given: rclone itself to Codex. A Drive token covers the whole Drive, which holds private personal documents.
 - Still due: rclone's shared Google client ID retires during 2026; John needs his own client ID or the exchange stops.
 - Copy and paste from the Codex terminal fails even without our changes; Claude can read Codex's session logs directly instead.
 
@@ -1227,7 +1225,7 @@ Convergence is the sharpening pass. After a batch of cases, run `converge.py` on
 
 Reify voices what was learned. After enough inferences to form coherent category seeds, `reify` produces a domain voice that synthesizes what the operators found across all cases. That voice is the evolved operator state made readable — not a summary, but the structure speaking in first person. This is where you can actually read whether the operators are learning the right thing.
 
-Human validation is the fitness signal. The whole loop is unsupervised until John reads a reified voice and says "that's what I know" or "that's wrong." His affidavits are the final calibration precisely because he can verify the operators against lived experience. That verification — capture to inbox, challenge to the reify framing — is what keeps the gradient pointed toward beneficial rather than just accurate.
+Human validation is the fitness signal. The whole loop is unsupervised until John reads a reified voice and says "that's what I know" or "that's wrong." Human review is the final calibration precisely because a person can verify the operators against what they know. That verification — capture to inbox, challenge to the reify framing — is what keeps the gradient pointed toward beneficial rather than just accurate.
 
 The locus of evolution is the operator vocabulary. When a keyword keeps appearing in high-tension harmful-outcome inferences and is absent from restorative ones, it's a candidate for promotion into the operator vocabulary itself — making the next extraction pass more sensitive to that exact pattern. The operators don't change structurally; their vocabulary sharpens toward what the data actually holds.
 
@@ -1306,7 +1304,7 @@ Landed the inference-store pivot intent and built the missing JSON-LD discovery 
 
 ## 2026-06-25 — In-plan fused pipeline
 
-Flaw-hunt before the Innocence-Project corpus turned into a throughput build. Fixed two pre-corpus flaws: (1) safe-default privacy gate — unset PRIVACY_GATE now FAILS CLOSED for sensitive off-box calls (only explicit =off relaxes), so forgetting it protects data instead of leaking it; (2) retry-on-invalid — new call_and_validate() re-asks on bad/malformed coordinate output (temp bump on retry) instead of silently dropping a dimension, wired through all 9 operators. Then John's reframe: keep processing IN-PLAN on claude -p (already no-API-key; the constraint was never cost, it's the subscription RATE wall), drop the free models (Groq/Gemini/llama3:8b all dead ends), and the real lever is cutting calls-per-inference. Built logos_fused.py — all 8 independent logos dims in ONE call (8→1; conflict stays separate since it reads logos), enums injected from coordinates.json, mappings reused from each operator's new parse() (refactored run = call_and_validate + parse). Built tag_store.py — resumable store driver: skip-if-complete, resume (skips the logos call alone if only conflict missing), write-after-each-substep, fail-fast exit 3 on LLMUnavailable, completeness manifest; cross_scale now warns on a partial store. Parity check (fused vs per-op, same Sonnet, public refs): only ~55% field agreement, with a SYSTEMATIC cooperative violated→honored flip and shaky structural — but it measures agreement-with-baseline, not correctness, and per-op self-variance was never measured. DECISION: ship fused, accept second-quality — extreme prototyping, no real data yet, goal is all-parts-working, refine later (hybrid: fuse the 4 clean dims, keep cooperative/structural focused). Verified end-to-end against real Sonnet on a scratch store: fresh → fused logos + conflict → complete + manifest; re-run → skipped (0 calls). model_map flipped logos+conflict → claude-sonnet-4-6 (in-plan). Hardware/local tier correctly deferred to genuinely-private data (John's own affidavits, last in sequence); the public DNA-exoneration corpus runs on claude -p now via `PRIVACY_GATE=off python3 tag_store.py`.
+Flaw-hunt before the Innocence-Project corpus turned into a throughput build. Fixed two pre-corpus flaws: (1) safe-default privacy gate — unset PRIVACY_GATE now FAILS CLOSED for sensitive off-box calls (only explicit =off relaxes), so forgetting it protects data instead of leaking it; (2) retry-on-invalid — new call_and_validate() re-asks on bad/malformed coordinate output (temp bump on retry) instead of silently dropping a dimension, wired through all 9 operators. Then John's reframe: keep processing IN-PLAN on claude -p (already no-API-key; the constraint was never cost, it's the subscription RATE wall), drop the free models (Groq/Gemini/llama3:8b all dead ends), and the real lever is cutting calls-per-inference. Built logos_fused.py — all 8 independent logos dims in ONE call (8→1; conflict stays separate since it reads logos), enums injected from coordinates.json, mappings reused from each operator's new parse() (refactored run = call_and_validate + parse). Built tag_store.py — resumable store driver: skip-if-complete, resume (skips the logos call alone if only conflict missing), write-after-each-substep, fail-fast exit 3 on LLMUnavailable, completeness manifest; cross_scale now warns on a partial store. Parity check (fused vs per-op, same Sonnet, public refs): only ~55% field agreement, with a SYSTEMATIC cooperative violated→honored flip and shaky structural — but it measures agreement-with-baseline, not correctness, and per-op self-variance was never measured. DECISION: ship fused, accept second-quality — extreme prototyping, no real data yet, goal is all-parts-working, refine later (hybrid: fuse the 4 clean dims, keep cooperative/structural focused). Verified end-to-end against real Sonnet on a scratch store: fresh → fused logos + conflict → complete + manifest; re-run → skipped (0 calls). model_map flipped logos+conflict → claude-sonnet-4-6 (in-plan). Hardware/local tier correctly deferred to genuinely-private data (last in sequence); the public DNA-exoneration corpus runs on claude -p now via `PRIVACY_GATE=off python3 tag_store.py`.
 
 *context: end-of-session wrapup after a flaw-audit of the vivify-operators pipeline that became a build — safe-default gate, retry, fused logos pass + resumable driver — settling on in-plan claude -p throughput over local/free models, and accepting second-quality fused output for the prototyping stage.*
 
@@ -1915,7 +1913,7 @@ The goal is social science for beneficial outcomes from conflict — universal, 
 - The goal is social science that anyone can use — not a legal product, not a tool for lawyers
 - Beneficial outcomes from conflict material for social benefit may include the legal domain, but that is incidental, not the target
 
-*context: Correcting the "lawyers" framing in memory — the court case is the prototype dataset for proving the model, not the commercial target; scope is universal social science.*
+*context: Correcting the "lawyers" framing in memory — court cases are the prototype dataset for proving the model, not the commercial target; scope is universal social science.*
 
 ---
 
