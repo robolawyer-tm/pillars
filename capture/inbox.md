@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-03 — inbox index
+
+The capture log now has a generated index, capture/INDEX.md: all entries grouped into eight threads (milestones and findings, survey data and access, public accounts, instrument checks and bias, theory and concepts, writing and outreach, tooling, other) and counted by month, each with its first sentence and a link to the full entry. It is rebuilt with `python3 make_inbox_index.py`; `--check` lists entries with words that deserve a privacy look before anything is shared.
+
+*context: turning a chronological working log of 150 captured notes into something a newcomer can navigate, as a first step toward shareable documentation.*
+
+---
+
 ## 2026-12-03 — data requests registered
 
 All four data requests are now properly in place: the German family panel and its successor surveys (approved, waiting for data and contract), three waves of a Dutch study of separated families (requested, waiting for the data owner), a Dutch study of adults who grew up with separated parents (requested and registered, after a first attempt that silently failed to register), and a 1998 Dutch divorce survey that is fully open (already held).
