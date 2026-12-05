@@ -1,5 +1,42 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-05 — reify round trip
+
+All 23 cameo readings were turned back into prose, from the readings alone, and each reconstruction was scored against the original account. The scores are Claude's reading, not checked by anyone else. The finding: the biggest loss is the family map.
+
+| What was looked for | Kept | Blurred | Lost | Out of |
+|---|---|---|---|---|
+| Who pressed on whom | 19 | 3 | 1 | 23 |
+| How it ended | 17 | 3 | 1 | 21 |
+| Decisive words | 13 | 9 | 1 | 23 |
+| Carrier (partner who drives, adviser, lawyer…) | 7 | 4 | 3 | 14 |
+| Child's own voice | 7 | 6 | 5 | 18 |
+| Who moved / what set the distance | 6 | 4 | 4 | 14 |
+| **Kin (grandparents, step-parents, half-siblings)** | 6 | 2 | **9** | 17 |
+
+**What survives:** power, pressure and outcome. The readings reliably say who pushed on whom and how it ended.
+
+**What gets lost is the family map:** who is related to whom, and who moved where.
+- Grandparents, stepmothers and half-brothers disappear in 9 of 17 cases.
+- The mover is lost or blurred in 8 of 14.
+- The child's voice often turns into a parent's. The New Zealand children missing their father's family come back as a parent saying "my children".
+
+**Errors that matter:**
+- 2019 NBCA 63 never says the move was refused, and loses that the girl's wish was not to move.
+- 2025 NBCA 78 has the court calling the child's words hyperbole. The court actually said that of the mother's account.
+- Danielle: one father coaching the children against their mother comes back as both parents recruiting.
+
+13 of the 23 add a small detail that isn't in the record.
+
+**What this means for the instrument:**
+- The strongest candidates for new coordinates are a **kin/layer coordinate** (which family circle each person sits in) and a **mover coordinate**. "Carried tie" comes behind them, which corrects the hint from the first four, where the carrier looked like the main loss.
+- The cameos already record the family layers by hand, but the operators don't.
+- This is the residue loop working as intended: the round trip shows where the instrument is blind.
+
+*context: reify (structure back to prose) was used as an instrument check on the 23 public cameos, under its own grounding rules, with the privacy gate off on John's word; the session also drew four more cameos at random and drafted a SIN'98 results page.*
+
+---
+
 ## 2026-12-03 — operator on remaining cameos
 
 All 23 cameos now have both a hand reading by Claude and a conflict-operator reading. On the last 7, the two agree less often than on the first 16:
