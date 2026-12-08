@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 154 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 155 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 154 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 9
+- 2026-12: 10
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -53,8 +53,9 @@ A generated map of the 154 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-05-08 — [prototype dataset and scope correction](inbox.md#2026-05-08--prototype-dataset-and-scope-correction): The goal is social science for beneficial outcomes from conflict — universal, not domain-specific.
 - 2026-04-28 — [epistemic posture as prompt property](inbox.md#2026-04-28--epistemic-posture-as-prompt-property): Epistemic posture as a worker prompt property, not a model property: Perplexity/Sonar = forward-looking, builds from implication; Gemini/NotebookLM = alarm-raising, anchors to citation; Anthropic = fair but tends …
 
-## Depth: public accounts (16)
+## Depth: public accounts (17)
 
+- 2026-12-08 — [family map and voice](inbox.md#2026-12-08--family-map-and-voice): Round 3 is running: 27 calls, with the gate off for this run only.
 - 2026-12-03 — [operator on remaining cameos](inbox.md#2026-12-03--operator-on-remaining-cameos): All 23 cameos now have both a hand reading by Claude and a conflict-operator reading.
 - 2026-12-03 — [random draw cameos](inbox.md#2026-12-03--random-draw-cameos): Four more accounts were drawn at random from the source pools (seed 20261203, every pool listed), bringing the set to 23.
 - 2026-12-02 — [gate second reader](inbox.md#2026-12-02--gate-second-reader): The third round is in, and it settles the question.

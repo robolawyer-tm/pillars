@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-08 — family map and voice
+
+Round 3 is running: 27 calls, with the gate off for this run only. The rebuilds now carry the voice record too, meaning who tells each account and how the child is heard.
+
+Since my own scoring has proved lenient, I won't score round 3 myself. Once it finishes, I'll stage a blind Codex job that mixes the round-3 rebuilds with the round-2 ones. That way both rounds are scored by the same reader in the same job, so the comparison is fair. It will run once your new Codex login works, alongside fm_003.
+
+*context: the family-map operator (each person's circle of the child's life before and after, every move of home, and now who tells the account and how the child is heard) passed a blind Codex check (circles 90% agreement, kappa 0.85/0.87) and a blind Codex scoring of the round trip confirmed it brings grandparents, step-family and who moved back (kin lost 9 -> 0); the child's voice remains the main loss and round 3 tests the new voice record.*
+
+---
+
 ## 2026-12-05 — reify round trip
 
 All 23 cameo readings were turned back into prose, from the readings alone, and each reconstruction was scored against the original account. The scores are Claude's reading, not checked by anyone else. The finding: the biggest loss is the family map.
