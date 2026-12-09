@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 156 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 157 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 156 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 11
+- 2026-12: 12
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -18,8 +18,9 @@ A generated map of the 156 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-05: 36
 - 2026-04: 13
 
-## Milestones and findings (19)
+## Milestones and findings (20)
 
+- 2026-12-09 — [back to basics](inbox.md#2026-12-09--back-to-basics): sweet, now we go back to basics
 - 2026-12-05 — [reify round trip](inbox.md#2026-12-05--reify-round-trip): All 23 cameo readings were turned back into prose, from the readings alone, and each reconstruction was scored against the original account.
 - 2026-12-03 — [SIN'98 three tests](inbox.md#2026-12-03--sin98-three-tests): SIN'98 is opened, run and re-sealed.
 - 2026-12-03 — [inbox index](inbox.md#2026-12-03--inbox-index): The capture log now has a generated index, capture/INDEX.md: all entries grouped into eight threads (milestones and findings, survey data and access, public accounts, instrument checks and bias, …

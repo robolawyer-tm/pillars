@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-09 — back to basics
+
+sweet, now we go back to basics
+
+*context: the project pivots from building and testing the pipeline to a refined restart from John's founding ideas, for human readers first (family researchers), with a drift map of his first ideas, a pivot note, and a simple way to paste his phone notes in unchanged and record a remove, refine or restore verdict for each piece.*
+
+---
+
 ## 2026-12-09 — round trip stop point
 
 The teller rule didn't work. Codex's scoring shows the child's voice is still lost in about the same number of accounts: 9 of 27 in round 4, against 8 in round 3.
