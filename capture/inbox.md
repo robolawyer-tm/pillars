@@ -1,5 +1,25 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-09 — round trip stop point
+
+The teller rule didn't work. Codex's scoring shows the child's voice is still lost in about the same number of accounts: 9 of 27 in round 4, against 8 in round 3.
+
+**Why:** 8 of the 9 are court decisions. In a court decision the teller is the court, so the new rule makes the court speak, and the child only appears as what the court says the child said. The reading records that the child was heard and which way they leaned on a move. It doesn't record what the child actually said, because by design the round trip sends no quotes from the source. So in court cases the loss comes from how the test is designed, not from a missing coordinate. The only fix would be to send the child's own words, and then the test would partly be copying the source.
+
+**Other results:**
+- Who pressed on whom improved (kept 12 → 17), probably from the conflict fix.
+- Everything else moved within the scorer's normal variation.
+- Every one of the 27 round-4 rebuilds invents or changes at least one fact, so rebuilt prose is never evidence.
+
+**I think this is the place to stop the round trip, after four rounds:**
+- **Solved and checked by Codex:** grandparents and step-family, and who moved. These survive now and didn't before.
+- **Known limit:** a child's voice in a court decision. The readings show that the child was heard, but not what they said.
+- **Improved:** the conflict readings for refused moves.
+
+*context: four rounds of the readings-only round trip on 27 public family accounts, each scored blind by Codex; the conflict operator's counter-force definition was rewritten for family cases after a three-reader check (hand, operator, Codex) and now reads a court refusing a move the way the other readers do.*
+
+---
+
 ## 2026-12-08 — family map and voice
 
 Round 3 is running: 27 calls, with the gate off for this run only. The rebuilds now carry the voice record too, meaning who tells each account and how the child is heard.
