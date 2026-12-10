@@ -1,5 +1,24 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — fabric and flow channels
+
+It's renamed: `for_repo/docs/middle_layer.md`. The AGENTS.md entry now reads "**The middle layer: fabric and flow**", all six links still work, and the ledger records the change.
+
+**And yes, that's the model exactly:**
+- **FABRIC** is the filesystem: plain files, sealed where private. It's what everything sits on.
+- **FLOW** is made of channels, each one function. You link them together, and data moves only when a channel runs.
+- **The n8n comparison fits.** In n8n each node is one step, and you wire nodes together on a canvas. Here, each channel is a node and the diagram in the page is the canvas.
+
+**n8n also suggests one improvement and one thing to avoid:**
+- **Keep:** the visual picture. Being able to see the whole flow is what makes it comprehensible, and that's the reason for the middle layer in the first place.
+- **Avoid:** n8n's configuration burden, where every node hides its own settings behind menus. Here, a channel's "configuration" is its line in the table plus the code it names. A channel that needs much more than that to explain is probably two channels.
+
+That second point is a practical test for the channel list: if a channel can't be described in one line, split it.
+
+*context: the middle-layer page of the restart was renamed to match how John thinks of it, confirming the model of FABRIC as the filesystem and FLOW as channels, one function each, linked visually like nodes in a workflow editor.*
+
+---
+
 ## 2026-12-10 — narrative hard, rest easy
 
 narrative was difficult but the rest went easily
