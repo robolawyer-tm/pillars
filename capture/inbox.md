@@ -1,5 +1,27 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — bonds design and reify layers
+
+I've made all three changes, in both the finished pages and the drafts.
+
+**1. Family court, experimental section.** It now states the written design in three plain lines, instead of just "a hypothesis under test":
+- **The design:** the unit is a pair of independent accounts of one broken bond. The test asks whether the bond shows structure neither account explains alone, beyond a shared cause, using the dyadic model and a formal check for context dependence.
+- **What would end it, named in advance:** true pairs that look no different from randomly shuffled ones; the dyadic model absorbing the correlation; effects that vanish when different models read the accounts.
+- **The boundary:** a hypothesis about how bonds are structured under separation, not a claim that people become entangled.
+
+The design note itself stays a private working note; the page carries its substance in its own words.
+
+**2. The ledger** now records **relations between parties and trajectory over time** as a prerequisite for the prize. Relations are partly covered now by the family map and the bond operator. Trajectory, tracking a case as it moves, isn't built yet. The prize needs both, because it compares where each tie goes under each option. It's deferred, with no live code changes during the restart.
+
+**3. The reify page** has a new section, **"Each answer comes in two layers"**:
+- **the reading:** plain prose shaped by the evidence
+- **the appendix:** the evidence behind each claim, how stable it was, and what wasn't measured
+- **its test of success:** a reader who knows nothing of the machinery can say what an answer shows, how sure the work is, and what it didn't measure
+
+*context: reviewing earlier outside and Claude-written strategy notes for the restart, three theory candidates (Black's dimensions of law, Benedict's synergy, Lotman's semiosphere) went into the review ledger, and the written design for measuring a bond as one thing and the two-layer answer were folded into the pages.*
+
+---
+
 ## 2026-12-10 — applications in for_repo
 
 The applications are in `for_repo` with their Read next link, and all 16 links in the folder check out.
