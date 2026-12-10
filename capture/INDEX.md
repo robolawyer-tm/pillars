@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 162 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 163 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 162 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 17
+- 2026-12: 18
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -76,8 +76,9 @@ A generated map of the 162 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-07-12 — [Generalization gradient and social neurology as testable hypothesis](inbox.md#2026-07-12--generalization-gradient-and-social-neurology-as-testable-hypothesis): What you're describing is a generalization gradient that already exists in embryo: rawtext fully particular — the account itself leftkeywords the account's own compression (92% appear nowhere else …
 - 2026-05-18 — [rabbit ears, emergent prediction, and the Logos framework](inbox.md#2026-05-18--rabbit-ears-emergent-prediction-and-the-logos-framework): The "rabbit ears" bimodal distribution in US voter data (already published in the social neurology work in pillars) predicts outcomes without confirmed causal explanation — and that is …
 
-## Instrument checks and bias (51)
+## Instrument checks and bias (52)
 
+- 2026-12-10 — [commitments and reify](inbox.md#2026-12-10--commitments-and-reify): Both are moved, with their Read next links.
 - 2026-12-10 — [narrative hard, rest easy](inbox.md#2026-12-10--narrative-hard-rest-easy): narrative was difficult but the rest went easily
 - 2026-12-10 — [intersection as join](inbox.md#2026-12-10--intersection-as-join): It's added.
 - 2026-11-20 — [judge working, maroon terminal](inbox.md#2026-11-20--judge-working-maroon-terminal): New Claude windows will now open with a dark maroon background (#4a1c24) and the title "claude", so they stand apart from Codex's navy windows.

@@ -1,5 +1,27 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — commitments and reify
+
+Both are moved, with their Read next links. `for_repo` now holds AGENTS.md and seven pages, and AGENTS.md's Read next list runs in a natural reading order:
+
+1. **Commitments:** the hard core the work keeps on purpose, and the belt of claims where the testing happens. **New, placed first,** since everything else builds on it.
+2. How LOGOS acts in the flow
+3. Narrative
+4. Operators and dimensions
+5. The middle layer: fabric and flow
+6. **Reify:** how the work answers a person's question: what it found, how it was found, and where it stops. **New, placed last,** since it's the output end.
+
+**For the finished copies, as before:**
+- inbox ids and the "for John to confirm" asides are removed
+- references to other pages are now real links (Commitments links to Narrative, Reify links to the middle layer)
+- all 10 links across the folder check out
+
+Moving Commitments to `for_repo` counts as your confirmation of the four hard-core commitments, and the ledger records it that way. If you want to adjust any of them later, it's a one-line change, and the change gets its own ledger entry.
+
+*context: after John's "too much popperism", the restart gained a declared hard core (bonds matter; thought is not rational reduction; beneficial means restoration; comprehension before cause) with testing kept for the belt, and reify's output was defined as a sourced answer that shows what it found, how, and where it stops.*
+
+---
+
 ## 2026-12-10 — fabric and flow channels
 
 It's renamed: `for_repo/docs/middle_layer.md`. The AGENTS.md entry now reads "**The middle layer: fabric and flow**", all six links still work, and the ledger records the change.
