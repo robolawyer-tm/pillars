@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — shared config published
+
+The shared Claude Code configuration now carries the new rule: structure comes from well-regarded sources, either published social science and anthropology or readings that earn their place through the work's own tests, and lived experience may propose a dimension on the same terms. The park and wrapup skills were published alongside it, and the publishing step now checks every change before anything goes out.
+
+*context: the public shared-config repo was brought in line with the rule change made earlier in the restart from basics; the capture is a summary because the session's detail concerned what must stay out of public repos.*
+
+---
+
 ## 2026-12-10 — how we test
 
 I've moved it to `for_repo/docs/how_we_test.md` and linked it second in AGENTS.md's Read next list, right after Commitments. The two belong together: what the work keeps on purpose, then how it tests everything else. All 12 links in `for_repo` check out.
