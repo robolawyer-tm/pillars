@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — narrative hard, rest easy
+
+narrative was difficult but the rest went easily
+
+*context: in the restart from basics, defining narrative took the longest (ending at "a causal byte in place of comprehension, carried by the loud layer"), while the LOGOS pages, the operators-and-dimensions definitions, the channel view of the vivify process, the intersection as the join, and the "human thought is not rational reduction" reference went in quickly.*
+
+---
+
 ## 2026-12-10 — intersection as join
 
 It's added. The LOGOS page now says, in the section on what joins the two sides:
