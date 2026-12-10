@@ -1,5 +1,22 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — intersection as join
+
+It's added. The LOGOS page now says, in the section on what joins the two sides:
+
+> - Empathy, named in the LOGOS line as the join, has no operator of its own; resonance (the emotional field) is the nearest, and emotion is "present but thin" in LOGOS
+> - **The join is an intersection in Kimberlé Crenshaw's sense (1989): where the analogic and the digital overlap, something happens that neither side explains alone, and empathy is what works there; a child's own words in a court decision, lost in every round trip, fell through exactly that overlap**
+
+The last part ties the idea to evidence: the one loss we couldn't fix is exactly an intersection case.
+
+**Also fixed:** the finished copy said "which John names as the join", a personal mention I'd missed. It now says "named in the LOGOS line". I swept every `for_repo` page afterwards, and none mentions you by name.
+
+Point taken on the politics, too. Named with Crenshaw and used for its structure, the concept carries itself.
+
+*context: the restart from basics added a channel view of the vivify process (fabric as the filesystem, flow as channels, one function each), kept the persona files in one plain language for people and models, and named the join between LOGOS's analogic and digital sides as an intersection in Crenshaw's sense.*
+
+---
+
 ## 2026-12-10 — persona as memory
 
 Noted, and it's in memory now. "Persona" names the memory-and-relationship layer, and "harness" stays only for the mechanical parts, like a lean call or a worker. None of the dimensional-fields files use "harness", so nothing needs changing there.
