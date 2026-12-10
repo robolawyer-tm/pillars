@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 167 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 168 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 167 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 22
+- 2026-12: 23
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -164,8 +164,9 @@ A generated map of the 167 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-04-26 — [perl autovivify storage](inbox.md#2026-04-26--perl-autovivify-storage): Core distinction: JSON in Python vs autovivification in Perl JSON in Python is a file format first — you know or build the structure, then serialize to text.
 - 2026-04-26 — [autovivify cloudflare NoSQL](inbox.md#2026-04-26--autovivify-cloudflare-nosql): Cloudflare persistent workers as autovivify NoSQL store — autovivify produces schemaless nested key-path structures that belong in document storage, not SQLite/Postgres/KV.
 
-## Writing, public face and outreach (16)
+## Writing, public face and outreach (17)
 
+- 2026-12-10 — [reify and marketing, one track](inbox.md#2026-12-10--reify-and-marketing-one-track): Yes, it is.
 - 2026-11-27 — [licensing done, backups](inbox.md#2026-11-27--licensing-done-backups): I'm not worried about the CLA - issue here is to prevent any others from licensing our work - what is the state of the old secrets you …
 - 2026-11-22 — [pivot back to vivify](inbox.md#2026-11-22--pivot-back-to-vivify): LESCC hackathon session closed; pivot back to vivify (omission Layer 2 next)
 - 2026-11-18 — [johnbessa.info polish](inbox.md#2026-11-18--johnbessainfo-polish): No, the memory limit isn't a reason to restart.

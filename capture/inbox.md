@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — reify and marketing, one track
+
+Yes, it is. It means they aren't two activities but one function seen from two sides. Reify turns the work back into human words, and marketing is where those words reach particular people; in the middle layer's terms, they're both the expression channel. The marketing tree is reify's output sorted by audience; the same rules apply to both (published sources, how it was found, where it stops, checked before it goes); one design serves the question-and-answer page, the family-map interface, a post and a briefing; and marketing output stops being ad hoc, because each piece becomes a reify output with a known source and a staged copy.
+
+*context: after the marketing tree was flattened to one folder per channel with staged copies, and NotebookLM's web interface was named as the model for reify's answer page, John saw that reify and marketing output share one track.*
+
+---
+
 ## 2026-12-10 — bonds design and reify layers
 
 I've made all three changes, in both the finished pages and the drafts.
