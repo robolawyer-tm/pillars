@@ -1,5 +1,24 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — how we test
+
+I've moved it to `for_repo/docs/how_we_test.md` and linked it second in AGENTS.md's Read next list, right after Commitments. The two belong together: what the work keeps on purpose, then how it tests everything else. All 12 links in `for_repo` check out.
+
+AGENTS.md's Read next list now runs:
+1. Commitments
+2. **How we test what we bring in**
+3. How LOGOS acts in the flow
+4. Narrative
+5. Operators and dimensions
+6. The middle layer: fabric and flow
+7. Reify
+
+The page had no inbox ids or names to remove; it was written clean.
+
+*context: John named the overarching function of the work, "we test all that we bring in", and asked for describing text on how new components are validated; the page lists seven tests with the scale each ranks on and the four steps by which a component earns its place.*
+
+---
+
 ## 2026-12-10 — commitments and reify
 
 Both are moved, with their Read next links. `for_repo` now holds AGENTS.md and seven pages, and AGENTS.md's Read next list runs in a natural reading order:

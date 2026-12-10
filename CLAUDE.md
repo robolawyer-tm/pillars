@@ -14,7 +14,7 @@ The human (semantic/analogical) conception drives everything. Code follows struc
 
 ## The core duality
 
-- **Left (Semantic):** Analogical, logos-based — language, emotion, felt meaning. LLMs participate here through analogical synthesis. This is the human side.
+- **Left (Semantic):** Analogic — language, emotion, felt meaning; human structure with evolved morality. LOGOS names the whole, both sides, joined by empathy. LLMs participate here through analogical synthesis. This is the human side.
 - **Right (Digital):** Analytical — code, filesystem, pattern detection. Supports the left; never reduces it.
 
 Output is always analogical. Synthesis happens from thesis without antithesis (not Hegelian). The right side serves the left.
@@ -49,10 +49,10 @@ secret creation (vivify + secrecy)
 raw inference text
   → left-LLM semantic pass (8-12 keyword clumps, felt meaning)
   → keyword co-occurrence graph (local only)
-  → emergent categories (3-4 layers, no external taxonomies)
+  → emergent categories (3-4 layers, no imposed taxonomies)
   → autovivified filesystem + JSON structure
   → right-digital pass (structural keywords, analytics)
-  → tension score (left/right divergence → beneficial outcome signal)
+  → tension score (three numbers: predicted from the operators, confirmed against the record, and the gap between them)
 ```
 
 ---
@@ -62,7 +62,7 @@ raw inference text
 - **Shell-first** at the high level — keep processes visible as shell commands
 - **Python** for executables and libraries — scripts easily wrapped into shell commands
 - **pipx** for wrapping Python code as shell-accessible commands
-- No opaque formats. No external taxonomies. All structure emerges from data.
+- No opaque formats. No imposed taxonomies or narratives: structure is well-regarded theory or tested readings, coded as operators and checked against data.
 - **Naming convention**: hyphens for project/repo names (`vivify-inferences`, `star-bridge`), underscores for files, directories, and executables (`vivify_core.py`, `extract_keywords`, `inferences/`)
 - **Python — app-level (public-facing, FABRIC components)**: Standard Python module structure — FABRIC component names as module names (`vivify.py`, `secrecy.py`, `freeze.py`, `server.py`), every module standalone via `if __name__ == '__main__':` with usage code. No pipx. Readable by anyone.
 - **Python — housekeeping (local admin)**: pipx-wrapped via a shell script in `sys_adm/`. Use `shell_template_pipx`. Not for public repos.
@@ -84,7 +84,7 @@ raw inference text
 
 ## What needs building
 
-`vivify/` — the inference pipeline (does not exist yet). See `CLAUDE_CODE_BOOTSTRAP.md` §3 and §9 for full spec and build order.
+`vivify/` — the inference pipeline now exists in the vivify-operators repo (built since this file was written). See `CLAUDE_CODE_BOOTSTRAP.md` §3 and §9 for full spec and build order.
 
 ---
 
@@ -125,7 +125,7 @@ Every LLM-edited file gets a footer line recording the model, date, path, and ch
 
 1. Local-first — zero cloud dependencies
 2. Privacy-preserving — all data stays local, SSH tunnels for transport
-3. No external taxonomies — all structure emerges from the data
+3. Well-regarded structure only — structure comes from published social science or anthropology, or from readings that earn their place through our own tests (blind second reader, round trip, width), coded as operators and tested against data; lived experience may propose a dimension on the same terms; no imposed narrative
 4. Analogical orientation — output serves human emotion and empathy
 5. Filesystem transparency — no opaque formats, human-readable JSON
 6. Python 3 + shell-first — see code style above
@@ -150,3 +150,4 @@ Every LLM-edited file gets a footer line recording the model, date, path, and ch
 <!-- llm: claude-sonnet-4-6 | 2026-04-14 | repos/pillars/CLAUDE.md | updated code style with 3 shell templates, added non-removal directive -->
 <!-- llm: claude-sonnet-4-6 | 2026-04-14 | repos/pillars/CLAUDE.md | added naming convention, two Python standards (app-level vs housekeeping/pipx) -->
 <!-- llm: claude-sonnet-4-6 | 2026-04-27 | repos/pillars/CLAUDE.md | updated documentation standard bullet count from 3-6 to up to 25 -->
+<!-- llm: claude-opus-5-5 | 2026-12-10 | repos/pillars/CLAUDE.md | on John's word: rule 3 and code-style line to well-regarded structure; flow line to 'no imposed taxonomies'; left side 'analogic' (LOGOS = whole); tension = three numbers; vivify pipeline exists in vivify-operators -->
