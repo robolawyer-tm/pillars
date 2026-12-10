@@ -1,5 +1,21 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — what narrative is
+
+Good place to stop. Everything is saved: your lines are in the inbox, the drafts are in `2_editing`, and the ledger is up to date. Nothing is waiting on a background run.
+
+A few questions to take with you on what narrative is, in case they're useful:
+
+1. **Whose story is it?** A child's own account is a narrative, and so is a judge's, a parent's, and ours. Is the line between field and pollution about who tells it, or about whether it's laid over someone else's experience?
+2. **Does narrative live on the left or the right?** It's made of language, so it's analogic. But a narrative that explains and concludes looks a lot like synthesis, which is the right side's job.
+3. **Is a court decision a narrative?** It tells what happened and imposes a meaning with codified authority. That might make it the place where the two sides meet in your LOGOS line.
+
+When you're back, `df_note` will take whatever comes to you.
+
+*context: the restart from basics began with John's phone notes: LOGOS defined as the whole (left analogic, human structure with evolved morality; right digital synthesis and codified ethics; joined by empathy), dimensions defined through operators grounded in well-regarded theory, and the claim that an imposed narrative is data pollution.*
+
+---
+
 ## 2026-12-09 — back to basics
 
 sweet, now we go back to basics
