@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 165 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 166 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 165 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 20
+- 2026-12: 21
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -76,8 +76,9 @@ A generated map of the 165 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-07-12 — [Generalization gradient and social neurology as testable hypothesis](inbox.md#2026-07-12--generalization-gradient-and-social-neurology-as-testable-hypothesis): What you're describing is a generalization gradient that already exists in embryo: rawtext fully particular — the account itself leftkeywords the account's own compression (92% appear nowhere else …
 - 2026-05-18 — [rabbit ears, emergent prediction, and the Logos framework](inbox.md#2026-05-18--rabbit-ears-emergent-prediction-and-the-logos-framework): The "rabbit ears" bimodal distribution in US voter data (already published in the social neurology work in pillars) predicts outcomes without confirmed causal explanation — and that is …
 
-## Instrument checks and bias (54)
+## Instrument checks and bias (55)
 
+- 2026-12-10 — [applications in for_repo](inbox.md#2026-12-10--applications-in-for_repo): The applications are in forrepo with their Read next link, and all 16 links in the folder check out.
 - 2026-12-10 — [shared config published](inbox.md#2026-12-10--shared-config-published): The shared Claude Code configuration now carries the new rule: structure comes from well-regarded sources, either published social science and anthropology or readings that earn their place through …
 - 2026-12-10 — [how we test](inbox.md#2026-12-10--how-we-test): I've moved it to forrepo/docs/howwetest.md and linked it second in AGENTS.md's Read next list, right after Commitments.
 - 2026-12-10 — [commitments and reify](inbox.md#2026-12-10--commitments-and-reify): Both are moved, with their Read next links.

@@ -1,5 +1,34 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — applications in for_repo
+
+The applications are in `for_repo` with their Read next link, and all 16 links in the folder check out.
+
+```
+for_repo/
+├── AGENTS.md
+└── docs/
+    ├── applications/
+    │   ├── 00_README.md
+    │   ├── 10_family_court.md
+    │   └── 20_capital_cases.md
+    ├── commitments.md
+    ├── dimensions/  (00_README.md, 10_in_use.md)
+    ├── how_we_test.md
+    ├── logos_in_the_flow.md
+    ├── middle_layer.md
+    ├── narrative.md
+    └── reify.md
+```
+
+AGENTS.md's Read next list now ends with **Applications**: where the work is used, family court and DNA exonerations, each told as what it found, how, and where it stops. It comes last because it builds on everything before it: commitments, testing, LOGOS, narrative, dimensions, the middle layer, and reify.
+
+The only clean-up needed was the inbox reference.
+
+*context: John's note on applications became two pages written in reify's answer form, family court (what broken bonds do to children, with joint measurement of a bond as an experimental hypothesis) and DNA exonerations (where the tools were built and tested), completing the first pass of the dimensional-fields pages.*
+
+---
+
 ## 2026-12-10 — shared config published
 
 The shared Claude Code configuration now carries the new rule: structure comes from well-regarded sources, either published social science and anthropology or readings that earn their place through the work's own tests, and lived experience may propose a dimension on the same terms. The park and wrapup skills were published alongside it, and the publishing step now checks every change before anything goes out.
