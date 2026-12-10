@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 158 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 159 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 158 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 13
+- 2026-12: 14
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -176,8 +176,9 @@ A generated map of the 158 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-04-28 — [Perplexity router architecture](inbox.md#2026-04-28--perplexity-router-architecture): Cloudflare Dynamic Workers + Perplexity as router + micro-model architecture: Dynamic Workers can contain agent connections (Claude API or Workers AI micro-models inside the isolate).
 - 2026-04-26 — [universal P2P connection tool](inbox.md#2026-04-26--universal-p2p-connection-tool): Full star-bridge vision: The phone is a portable network star that reconstitutes a trusted local network wherever it goes — rural field, coffee shop, client site.
 
-## Tooling and infrastructure (6)
+## Tooling and infrastructure (7)
 
+- 2026-12-10 — [persona as memory](inbox.md#2026-12-10--persona-as-memory): Noted, and it's in memory now.
 - 2026-11-21 — [LESCC hackathon PRs](inbox.md#2026-11-21--lescc-hackathon-prs): Good session.
 - 2026-11-20 — [single instance restart](inbox.md#2026-11-20--single-instance-restart): Only one Claude Code instance is running right now: this one, started in ~/repos on Nov 18 at 17:49.
 - 2026-11-11 — [ctrl-Z launcher fix](inbox.md#2026-11-11--ctrl-z-launcher-fix): I committed the Ctrl+Z fix to sysadm as 7bd3bc0 and pushed it, so your local copy and GitHub now match.

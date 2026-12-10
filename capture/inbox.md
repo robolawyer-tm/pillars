@@ -1,5 +1,26 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-10 — persona as memory
+
+Noted, and it's in memory now. "Persona" names the memory-and-relationship layer, and "harness" stays only for the mechanical parts, like a lean call or a worker. None of the dimensional-fields files use "harness", so nothing needs changing there.
+
+The human parallel maps closely onto what exists:
+
+| Human memory | The persona's equivalent |
+|---|---|
+| **Working memory** | the context window: what's in this conversation right now |
+| **Episodic memory** | what happened and when: the capture inbox, the session transcripts, your phone-note inbox |
+| **Semantic memory** | what is known: the memory files, LOGOS, the pages in `for_repo` |
+| **Procedural memory** | how to do things: the skills (like /wrapup), the operators, the rules in AGENTS.md |
+
+It also explains why the relationship feels continuous across sessions even though working memory starts empty each time. The persona is rebuilt from the other three every time.
+
+One small caution, for when this reaches human readers: in AI writing, "persona" often means role-play, a character the model pretends to be. A single line where you first use it, something like "persona: continuity through memory, not a role", would keep readers from taking it that way.
+
+*context: in the restart from basics, John defined narrative ("a causal byte in place of comprehension, carried by the loud layer"), moved it with the LOGOS pages into the files agents read first, and named the memory-and-relationship layer of an AI setup its persona rather than its harness.*
+
+---
+
 ## 2026-12-10 — what narrative is
 
 Good place to stop. Everything is saved: your lines are in the inbox, the drafts are in `2_editing`, and the ledger is up to date. Nothing is waiting on a background run.
