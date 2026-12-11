@@ -1,5 +1,18 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — hard core: social first
+
+Two lines joined the hard core of the commitments, from John's own focus text:
+
+- Social first, then the individual. The work is socially focused: it models better shared circumstances, which then help individuals individually as required for the outcome to be beneficial
+- The court is one stop along lived experience. In a legal dispute the work reads both sides' opposing accounts against its referential system to (a) build a baseline that fills omissions where the accounts or other sources show them, and (b) model outcomes that are beneficial for all, saying plainly what any arrangement leaves unresolved
+
+The qualifiers keep the baseline to evidence and keep "beneficial for all" as the aim without claiming it is always reached. The hard core changes only by a deliberate decision, written down; this one is logged in the review ledger.
+
+*context: John wrote the focus text to narrow outside models' contributions; both outside documents that day had opened by restating it, and he then made it a commitment*
+
+---
+
 ## 2026-12-11 — outside models contribute
 
 As I say a lot, LLMs apparently get excited by the project and attempt to contribute without asking, which is a good thing of course. Other topics I work with, especially working with social negativity, tend to get push back that may be guardrails. So don't fret the sugar coating and exuberance.
