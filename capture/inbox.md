@@ -1,5 +1,19 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — education, outreach and reify
+
+Reify and marketing are a live question, not a parked one: marketing is education that is static, and reify's final output is information too, which is confusing. One way in: everything is information drawn from the same published work, under the same rules; what differs is who sets the question and which way it moves.
+
+- Education (the pages, explainers, briefings): we set the question ahead of time; it waits to be read; static, written once for an audience
+- Outreach (LinkedIn, posts, the site): we set it; it is pushed out to bring people in; short, and points to the education
+- Reify (the answer page): the reader sets it; pulled by a question; made on request from the education pages
+
+On this reading most of what sits under "marketing" is education, and only outreach is marketing in the usual sense. Education and reify meet rather than compete: an education page is the answer to a question we expected; reify answers the ones we didn't, from those same pages. A way in, not a decision.
+
+*context: the working rules page had just moved into the future repository; John lifted reify and marketing out of the parked list because it needs a lot of thought and cannot be forgotten*
+
+---
+
 ## 2026-12-11 — LinkedIn queue pruned
 
 The LinkedIn queue went from 26 unposted drafts to 10. The ten kept face people and fit the restart: distance rather than side, what happens after the order, how few family cases reach a written decision, blocked visits and in-laws, the child's voice and who carries it, what our readings lose, the family map checked, a tool built on criminal cases corrected for families, narrative and the quiet majority, and one post on a check that withdrew our own finding. Sixteen were retired, not deleted: drafts resting on findings since withdrawn, instrument housekeeping, early wrongful-conviction method, and posts superseded by later family work.
