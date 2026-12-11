@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — outside models contribute
+
+As I say a lot, LLMs apparently get excited by the project and attempt to contribute without asking, which is a good thing of course. Other topics I work with, especially working with social negativity, tend to get push back that may be guardrails. So don't fret the sugar coating and exuberance.
+
+*context: two outside models (Claude webface, ChatGPT) sent unasked LOGOS contributions in one day: a schema and plain reading, a researcher list and a focused research brief; the plain reading became the glossary of dimensions and the brief named cross-account event alignment as the first experiment after the restart*
+
+---
+
 ## 2026-12-11 — social before individual
 
 The researcher list ChatGPT expanded for LOGOS is mostly social, but where it says what "beneficial" means it turns to individuals: well-being, self-determination, capabilities, autonomy. That has the order backwards for this work. We read the social field and the bonds, improve the circumstances, and individuals benefit through those, with individual help only where it's needed. So the individual well-being researchers belong at the end, as a check on whether a better arrangement actually reached each person, not as the definition of better.
