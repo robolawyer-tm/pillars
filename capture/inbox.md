@@ -1,5 +1,24 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — social before individual
+
+The researcher list ChatGPT expanded for LOGOS is mostly social, but where it says what "beneficial" means it turns to individuals: well-being, self-determination, capabilities, autonomy. That has the order backwards for this work. We read the social field and the bonds, improve the circumstances, and individuals benefit through those, with individual help only where it's needed. So the individual well-being researchers belong at the end, as a check on whether a better arrangement actually reached each person, not as the definition of better.
+
+Underneath the tilt, there are real finds for gaps in the operators' theory:
+
+- Viviana Zelizer, relational work: money and obligation as part of relationships, which could ground the "keeps score" value on the what-is-at-stake dimension
+- Halbwachs, the Assmanns and Connerton on collective memory: theory for how meaning travels and how it is remembered
+- Miranda Fricker, epistemic injustice: a theory for whether the child is heard
+- Froma Walsh on family resilience and Boszormenyi-Nagy on obligations between generations: for the bond operator
+- Bowker and Star, Sorting Things Out: what classification systems make visible or hide, which backs the rule against imposed narrative
+- Max-Neef's synergistic satisfiers, one act meeting several needs at once, beside Benedict's synergy
+
+The names come from a model's memory and are unverified; each is checked against its source before it is cited. The list's later stages (simulate, evaluate, choose, learn) frame the parked third phase; they are not new scope now.
+
+*context: reviewing an outside model's researcher list for LOGOS, the day the plain glossary of dimensions moved into the future repository*
+
+---
+
 ## 2026-12-10 — reify and marketing, one track
 
 Yes, it is. It means they aren't two activities but one function seen from two sides. Reify turns the work back into human words, and marketing is where those words reach particular people; in the middle layer's terms, they're both the expression channel. The marketing tree is reify's output sorted by audience; the same rules apply to both (published sources, how it was found, where it stops, checked before it goes); one design serves the question-and-answer page, the family-map interface, a post and a briefing; and marketing output stops being ad hoc, because each piece becomes a reify output with a known source and a staged copy.

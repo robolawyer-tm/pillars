@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 168 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 169 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 168 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 23
+- 2026-12: 24
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -135,8 +135,9 @@ A generated map of the 168 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-05-18 — [structural commitment preservation operator](inbox.md#2026-05-18--structural-commitment-preservation-operator): The DNA exoneration cases where prosecutors themselves support innocence yet the defendant remains imprisoned reveal a specific divergence operator distinct from deception: structural commitment preservation.
 - 2026-04-26 — [capture skill test](inbox.md#2026-04-26--capture-skill-test): (no preceding assistant response to capture — invoked immediately after restart)
 
-## Theory and concepts (26)
+## Theory and concepts (27)
 
+- 2026-12-11 — [social before individual](inbox.md#2026-12-11--social-before-individual): The researcher list ChatGPT expanded for LOGOS is mostly social, but where it says what "beneficial" means it turns to individuals: well-being, self-determination, capabilities, autonomy.
 - 2026-11-17 — [logos map, LLM evolution](inbox.md#2026-11-17--logos-map-llm-evolution): this is good because it shows LLM evolution
 - 2026-11-09 — [over-purposed tech](inbox.md#2026-11-09--over-purposed-tech): - yes this good, "narrow the purpose" is something I think about a lot, that over-purposed tech (for marketing) can't be applied elsewhere when it easily could
 - 2026-10-31 — [cheaper-model trial for bond](inbox.md#2026-10-31--cheaper-model-trial-for-bond): The agreement check is done.
