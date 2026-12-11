@@ -1,5 +1,16 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — what the commitments ask of contributions
+
+- Lead with shared circumstances, relationships and the social field; individual well-being theory comes after, as a check that a better arrangement reached each person
+- A baseline fills gaps only from evidence: what the accounts or other sources show, never what a theory expects
+- "Beneficial for all" is the aim; show the arrangements that come closest and what each leaves unresolved, rather than declaring agreement
+- The hard core is not what gets tested; the specific claims, measures and operators built on it are
+
+*context: the two new hard-core commitments (social first; the court as one stop) were summarized for the outside models that contribute to the project*
+
+---
+
 ## 2026-12-11 — hard core: social first
 
 Two lines joined the hard core of the commitments, from John's own focus text:
