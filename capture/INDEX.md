@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 172 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 173 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 172 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 27
+- 2026-12: 28
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -18,8 +18,9 @@ A generated map of the 172 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-05: 36
 - 2026-04: 13
 
-## Milestones and findings (20)
+## Milestones and findings (21)
 
+- 2026-12-11 — [LinkedIn queue pruned](inbox.md#2026-12-11--linkedin-queue-pruned): The LinkedIn queue went from 26 unposted drafts to 10.
 - 2026-12-09 — [back to basics](inbox.md#2026-12-09--back-to-basics): sweet, now we go back to basics
 - 2026-12-05 — [reify round trip](inbox.md#2026-12-05--reify-round-trip): All 23 cameo readings were turned back into prose, from the readings alone, and each reconstruction was scored against the original account.
 - 2026-12-03 — [SIN'98 three tests](inbox.md#2026-12-03--sin98-three-tests): SIN'98 is opened, run and re-sealed.

@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-11 — LinkedIn queue pruned
+
+The LinkedIn queue went from 26 unposted drafts to 10. The ten kept face people and fit the restart: distance rather than side, what happens after the order, how few family cases reach a written decision, blocked visits and in-laws, the child's voice and who carries it, what our readings lose, the family map checked, a tool built on criminal cases corrected for families, narrative and the quiet majority, and one post on a check that withdrew our own finding. Sixteen were retired, not deleted: drafts resting on findings since withdrawn, instrument housekeeping, early wrongful-conviction method, and posts superseded by later family work.
+
+*context: first of the parked items taken up after the restart's foundation pages; marketing is reify's output staged by audience, so the queue now matches what the work currently says*
+
+---
+
 ## 2026-12-11 — what the commitments ask of contributions
 
 - Lead with shared circumstances, relationships and the social field; individual well-being theory comes after, as a check that a better arrangement reached each person
