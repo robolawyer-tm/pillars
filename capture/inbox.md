@@ -1,5 +1,19 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-12 — five dimension decisions
+
+John settled five decisions on the dimension design:
+
+1. The name page is written now, as a plain draft with a slot for John's own opening: field as the accounts gathered (with the potato-field echo: Fisher and Mackenzie's 1923 trial at Rothamsted, and a plot as ground before it was a graph); a dimension as a question with a fixed list of answers, about forty in use, read by thirteen operators; what an account leaves out recorded as a finding; not physics; how dimensions are chosen and changed; describing, never judging; a table of readings today, with the field as the work ahead and nothing claimed until it runs
+2. Each telling gets a hand-written header fixed at the draw (case type from the pool; the focal child as a role, never a name), back-filled for existing tellings; it lands in the new repository's case telling standard, not as a live edit during the restart
+3. The single name for "applies, but the account gives no basis" is `unstated`, used only on world dimensions (what happened to the people); record dimensions (what the decision itself does, such as whether the child was heard) keep their own values, because there the absence is what was measured
+4. `gone` stays the outermost circle, with a separate exit-reason field recorded only when a person is gone: died, cut off, removed for safety, unstated; restoration aims at cut off, died cannot be restored, removed for safety is protection
+5. A reference channel is added as proposed, between meeting and model: marked fills for what accounts leave out, evidence and estimates kept apart, the pattern of absences studied first, voices never filled; the hard core's wording on the baseline changes only when a first estimate is made
+
+*context: decisions on the dimension design note, after four rounds with an outside model and a claim-by-claim check against the code*
+
+---
+
 ## 2026-12-12 — fabric holds the dimensions, flow moves accounts along them
 
 Dimensions are what fabric and flow share: the coordinate system every file is written in and every channel reads or writes.
