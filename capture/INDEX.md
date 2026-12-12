@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 177 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 178 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 177 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 32
+- 2026-12: 33
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -43,8 +43,9 @@ A generated map of the 177 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-07-10 — [Repos touched by the field run](inbox.md#2026-07-10--repos-touched-by-the-field-run): The Sutton field-run process touched three repos under ~/repos/: 1.
 - 2026-04-27 — [session milestones pre-web](inbox.md#2026-04-27--session-milestones-pre-web): Session milestones before web rebuild: dynamic worker model routing live, vivify pipeline run on own public text for the first time, doc standard updated (min 1 / max …
 
-## Survey data and access (10)
+## Survey data and access (11)
 
+- 2026-12-12 — [fabric holds the dimensions, flow moves accounts along them](inbox.md#2026-12-12--fabric-holds-the-dimensions-flow-moves-accounts-along-them): Dimensions are what fabric and flow share: the coordinate system every file is written in and every channel reads or writes.
 - 2026-12-03 — [data requests registered](inbox.md#2026-12-03--data-requests-registered): All four data requests are now properly in place: the German family panel and its successor surveys (approved, waiting for data and contract), three waves of a Dutch …
 - 2026-12-02 — [data requests out](inbox.md#2026-12-02--data-requests-out): no issues as I check my mail
 - 2026-11-30 — [data sealed, NFN requested](inbox.md#2026-11-30--data-sealed-nfn-requested): The helper scripts that run a second assistant on this laptop now have tracked source copies in a private admin repo, with a short README.

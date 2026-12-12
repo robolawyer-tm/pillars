@@ -1,5 +1,18 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-12 — fabric holds the dimensions, flow moves accounts along them
+
+Dimensions are what fabric and flow share: the coordinate system every file is written in and every channel reads or writes.
+
+- Fabric gains one plain file, a registry with one entry per dimension (kind, trigger, values, name for absent, which operators answer it), above today's per-operator vocabulary; each reading stays a plain file holding the account's position; the field is all of them read together
+- Each flow channel touches one part of a dimension: field decides whether it applies, reading gives value or absent, survey speaks the same dimensions from the population side, check decides what earns its place, meeting compares, model moves along ordered dimensions, expression reads positions back into plain words
+- The store channel, about to be kept or parked as little used, gets a clear job: everything that needs many accounts at once (the routing map, which dimensions move together, correspondence analysis) is where the table becomes a field
+- Two naming questions follow: "field" is both the first channel and the whole field of positions, and "store" undersells where the field is made
+
+*context: John hopes to gel FABRIC and FLOW with dimensions; a first mapping, sent to an outside model to test*
+
+---
+
 ## 2026-12-12 — dimension design note
 
 A dimension should carry its kind, whether it applies to an account, and a value or absent when it does, so readings become positions in a field rather than rows in a table.
