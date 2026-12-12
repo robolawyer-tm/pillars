@@ -1,5 +1,22 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-12 — dimension design note
+
+A dimension should carry its kind, whether it applies to an account, and a value or absent when it does, so readings become positions in a field rather than rows in a table.
+
+- Kind (Stevens): category, ordered or number; order gives movement a size
+- Applies: a trigger written into the definition, read from a hand-written telling header fixed at the draw (case type; focal child as a role), never from operator output
+- Value or absent: the operator alone decides; absent is a finding, such as a child whose views do not appear
+- The gate stays out of vivify, which remains blind; routing is learned by counting over the store; when unsure, route
+- A gate switches on one dimension at a time, after a shadow run with no lost readings and thresholds frozen beforehand
+- From table to field: paths over time, dimensions that move together, and multiple correspondence analysis to let the field show its own main axes
+
+Three rounds with an outside model converged on this; it waits for the restart, after deciding whether the main runner calls the operators and after a measure of list agreement exists.
+
+*context: John asked to fold the dimension-gate exchange and the dimensions-as-space review into one design note*
+
+---
+
 ## 2026-12-12 — ingest bundles overwrite
 
 The ingest bundle is for outside readers: web-based models, and collaborators once they find their own models can read it. It does nothing for the work itself. So it follows the snapshots rule: the site holds one copy under a fixed name, overwritten at each wrapup, and the laptop now keeps only the newest bundle, with each old bundle's index removed alongside it. A full wrapup with a new bundle sends roughly half a megabyte to a megabyte; an ordinary one, about 45 KB.
