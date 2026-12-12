@@ -1,6 +1,6 @@
 # Inbox index — captured notes by thread and month
 
-A generated map of the 174 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
+A generated map of the 175 entries in [inbox.md](inbox.md), grouped by thread, newest first; rebuilt by `make_inbox_index.py`.
 
 - Each line: date, topic, and the entry's first sentence; the topic links to the full entry
 - Threads are assigned by keyword rules in the script (first match wins); an entry appears once
@@ -8,7 +8,7 @@ A generated map of the 174 entries in [inbox.md](inbox.md), grouped by thread, n
 
 ## Entries per month
 
-- 2026-12: 29
+- 2026-12: 30
 - 2026-11: 39
 - 2026-10: 22
 - 2026-09: 6
@@ -55,8 +55,9 @@ A generated map of the 174 entries in [inbox.md](inbox.md), grouped by thread, n
 - 2026-05-08 — [prototype dataset and scope correction](inbox.md#2026-05-08--prototype-dataset-and-scope-correction): The goal is social science for beneficial outcomes from conflict — universal, not domain-specific.
 - 2026-04-28 — [epistemic posture as prompt property](inbox.md#2026-04-28--epistemic-posture-as-prompt-property): Epistemic posture as a worker prompt property, not a model property: Perplexity/Sonar = forward-looking, builds from implication; Gemini/NotebookLM = alarm-raising, anchors to citation; Anthropic = fair but tends …
 
-## Depth: public accounts (23)
+## Depth: public accounts (24)
 
+- 2026-12-12 — [dimensions: a table, not yet a space](inbox.md#2026-12-12--dimensions-a-table-not-yet-a-space): "Dimension" is in the name, and the code does not yet earn it.
 - 2026-12-11 — [what the commitments ask of contributions](inbox.md#2026-12-11--what-the-commitments-ask-of-contributions): - Lead with shared circumstances, relationships and the social field; individual well-being theory comes after, as a check that a better arrangement reached each person - A baseline …
 - 2026-12-11 — [hard core: social first](inbox.md#2026-12-11--hard-core-social-first): Two lines joined the hard core of the commitments, from John's own focus text: - Social first, then the individual.
 - 2026-12-11 — [outside models contribute](inbox.md#2026-12-11--outside-models-contribute): As I say a lot, LLMs apparently get excited by the project and attempt to contribute without asking, which is a good thing of course.

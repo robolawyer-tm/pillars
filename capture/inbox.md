@@ -1,5 +1,17 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-12 — dimensions: a table, not yet a space
+
+"Dimension" is in the name, and the code does not yet earn it. Today a dimension is a named question with a fixed list of answers (about 40, read by 13 operators); most are plain categories with no order or distance; accounts are compared by same answer or not, weighted by how rare the match is; only the family map uses order, to mark someone who moved outward. It is a well-built table of readings, each account a row, not yet a space where accounts have positions and distances.
+
+What would earn the name: say what kind each dimension is (category, ordered, number: Stevens 1946); use order where it exists, so a change has a size; treat before and after, and replay, as paths through the space; check which dimensions move together; and let the field show its own main dimensions from the coded answers with multiple correspondence analysis, the method Bourdieu used to build social space and fields. Theory supplies the questions; the data shows the dimensions of the field.
+
+"Field" comes from field data, what we read; and statistics itself grew from field trials: Fisher's 1923 potato experiment at Rothamsted gave the first analysis of variance, and a "plot" was first a plan of a piece of ground.
+
+*context: John asked what the trademark's "dimensions" mean in practice, since people will ask; logged OPEN for after the restart*
+
+---
+
 ## 2026-12-11 — education, outreach and reify
 
 Reify and marketing are a live question, not a parked one: marketing is education that is static, and reify's final output is information too, which is confusing. One way in: everything is information drawn from the same published work, under the same rules; what differs is who sets the question and which way it moves.
