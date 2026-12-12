@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-12 — ingest bundles overwrite
+
+The ingest bundle is for outside readers: web-based models, and collaborators once they find their own models can read it. It does nothing for the work itself. So it follows the snapshots rule: the site holds one copy under a fixed name, overwritten at each wrapup, and the laptop now keeps only the newest bundle, with each old bundle's index removed alongside it. A full wrapup with a new bundle sends roughly half a megabyte to a megabyte; an ordinary one, about 45 KB.
+
+*context: John asked how many bytes a full wrapup transfers and whether ingest files were kept off the laptop*
+
+---
+
 ## 2026-12-12 — dimensions: a table, not yet a space
 
 "Dimension" is in the name, and the code does not yet earn it. Today a dimension is a named question with a fixed list of answers (about 40, read by 13 operators); most are plain categories with no order or distance; accounts are compared by same answer or not, weighted by how rare the match is; only the family map uses order, to mark someone who moved outward. It is a well-built table of readings, each account a row, not yet a space where accounts have positions and distances.
