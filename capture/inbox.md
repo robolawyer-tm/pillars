@@ -1,5 +1,21 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-14 — first public version
+
+Next steps for Dimensional Fields, as of 14 December 2026: the pages went public on GitHub today; what follows is mostly finishing the words and moving drafted changes into the repository, one at a time, on John's word.
+
+- Today: the repository is public (github.com/robolawyer-tm/dimensional-fields, writing under CC BY 4.0); the family-court page now says only what was measured (contact, not the bond; association, not cause); a README for people was added, its opening left for John
+- Next, in John's own words: the README's opening; the name page ("What the name means"); the family-court page in his words
+- Drafted and waiting to move: "Kept" split into reliable (the operator) and valid (the dimension); narrative can get in at both ends, with a fourth rule for answers (tell a finding as it was measured); a proposed reference channel (marked fills for what accounts leave out, voices never estimated); findings reach words straight today, through the reference and model channels later
+- Under way: expression round trip 01, scored by a different model, because Claude wrote the trial items
+- Open: registry fields, roles, plain questions for every page; how reify and outreach fit together
+- Later: build the reference channel, then the model channel, following the dimension design note
+- Outside models now read the public pages directly: one set of instructions (webface_instructions.md in the repository) for the Claude and ChatGPT projects, basics first, deeper pages only when needed
+
+*context: the restart's pages went public on GitHub; next steps summarized for the Claude webface project, which suggested the "Kept" split as the first draft to move*
+
+---
+
 ## 2026-12-12 — five dimension decisions
 
 John settled five decisions on the dimension design:
