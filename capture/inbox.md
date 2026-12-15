@@ -1,5 +1,24 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-15 — reviewed drafts made public
+
+The middle-layer half and the reference channel are now public on `docs/middle_layer.md`.
+
+- **Diagram:** it now shows two paths. Findings go straight to expression today. Later they will go through the reference channel and then the model channel, both marked as not built.
+- **Reference channel:** it has a table row and its own section, both marked not built.
+  - I left out the "John" asides.
+  - The section said its design is in `30_dimension_design.md`, which isn't public. It now says "the design is not yet published" instead.
+  - I reworded one bullet so it links to the commitments page: "Gives the commitment to a baseline that fills omissions its place in the flow". It used to quote your words as "John's". Change it if you'd say it differently.
+- **Expression section:** it now says that findings come straight to expression today. It also says this is the second place an imposed narrative can get in: a finding told more strongly than it was measured.
+- **Published:** commit `8ab6df7` is pushed and the site is updated. The site's copy shows both new parts, and every link on the page works.
+- **Ledger:** I added a row for this move. Both files were backed up before editing.
+
+That clears ChatGPT's proposals 2 to 4, all now public. The rest needs your own words: the README opening, the name page and the family-court page. The design page `30_dimension_design.md` is still a draft, and publishing it is your call.
+
+*context: moving approved drafts into the public dimensional-fields repository one at a time on John's word (Kept split into Reliable and Valid, "field data" correction, reify's fourth rule, the middle-layer path with the reference channel).*
+
+---
+
 ## 2026-12-14 — first public version
 
 Next steps for Dimensional Fields, as of 14 December 2026: the pages went public on GitHub today; what follows is mostly finishing the words and moving drafted changes into the repository, one at a time, on John's word.
