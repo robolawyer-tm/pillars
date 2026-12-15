@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-15 — grounding for comprehension
+
+Clark and Brennan is now in the Dimensional Fields inbox, `draft/1_new_ideas/00_inbox.md` (id `20261215-181746-585395`). The entry has the full reference, the main point and why it fits. It is marked as my suggestion and a lead, not your note.
+
+I also have to correct myself: the `~/dimensional-fields/inbox/` folder I told you about earlier doesn't exist. The inbox is `~/dimensional-fields/draft/1_new_ideas/`. I've fixed the path in `webface_page_instructions.md` and in memory, so drawings and saved webface pages go in `draft/1_new_ideas/`.
+
+*context: building a two-way path of comprehension between John and Claude (hand-drawn flowcharts in, a webface page project that starts from zero out), and noting that models agreeing fluently is not the same as people understanding.*
+
+---
+
 ## 2026-12-15 — reviewed drafts made public
 
 The middle-layer half and the reference channel are now public on `docs/middle_layer.md`.
