@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — webfaces outside view folder
+
+Good name: it says what the folder is before anyone opens it. I've caught up the records: memory now points to `webfaces_outside_view/` for the set of five; the ledger has a new row for the rename, and the earlier row stays as it was, by the ledger rule; the README has a footer noting the rename, and its links are relative, so they all still work.
+
+*context: the exchange with the webface LLMs (our reply and facts sheet, their chart and refinement notes) was moved from ~/new_material into ~/dimensional-fields/webfaces_outside_view/, outside git, with a README listing the set of five to give them; the webfaces' chart was named the day's milestone, theirs, and a LinkedIn draft was queued for it.*
+
+---
+
 ## 2026-12-19 — webface set consistent
 
 Yes. As of today the four agree with each other: the pages bundle matches the public pages at `b7f2b78`, the code bundle is at `87a084f`, and the reply and facts sheet were written against both.
