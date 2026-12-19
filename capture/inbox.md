@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — webface baby steps
+
+The reply for the webfaces is saved as `~/new_material/reply_to_webfaces_2026-12-19.md`, and the chatgpt account can read it. It covers what was checked, the fix with its commit, the correction on the reify inputs, what their chart is missing (the survey side), what has changed on the pages, three next baby steps, and the usual answering rules.
+
+*context: the ChatGPT and Claude webfaces charted the code's flow in small steps; their finding that fabric.py's facts call skipped the privacy gate was confirmed and fixed (vivify-operators 87a084f, a restart exception on John's word), the code bundle was rebuilt, and a reply with next steps was written for them.*
+
+---
+
 ## 2026-12-18 — documentation track done
 
 Nothing urgent. Everything from today is already safe: all five commits are pushed to GitHub and the site is updated; the drafts, ledger and memory are saved on disk, with backups; the pages bundle is current.
