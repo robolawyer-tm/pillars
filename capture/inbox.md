@@ -1,5 +1,18 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-18 — documentation track done
+
+Nothing urgent. Everything from today is already safe: all five commits are pushed to GitHub and the site is updated; the drafts, ledger and memory are saved on disk, with backups; the pages bundle is current.
+
+For next session:
+1. Your webface projects. The Vivify re-org project reads the raw GitHub links, so it already sees today's pages. Any project you gave the bundle file needs the new `dimensional_fields_pages_2026-12-18.md` uploaded.
+2. Your decision on the conflict dimensions, which is the fixing track.
+3. Your own words for the name page, the goal page and the README opening. These are the biggest gaps for people coming to the work cold.
+
+*context: the public pages were brought up to date with what is known (conflict readings not kept and the rerun status corrected, who reads, function separated from the instrument, family-court limits), in five commits a999806 to b7f2b78, and the pages bundle rebuilt.*
+
+---
+
 ## 2026-12-15 — grounding for comprehension
 
 Clark and Brennan is now in the Dimensional Fields inbox, `draft/1_new_ideas/00_inbox.md` (id `20261215-181746-585395`). The entry has the full reference, the main point and why it fits. It is marked as my suggestion and a lead, not your note.
