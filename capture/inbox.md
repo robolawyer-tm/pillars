@@ -1,5 +1,21 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — field data to field
+
+The short answer is that it hasn't happened yet. We have field data and a table of readings. A field in the full sense is the next stage, and it's designed but not built.
+
+1. Field data: one account as it comes in, such as a court decision or a child's own account. It's raw material, a person's own telling, not narrative.
+2. Telling: the account written down without our conclusions. This is the field step.
+3. Reading: operators place the telling on dimensions. Now it's a row in a table, one account and its values.
+4. Kept: only readings on dimensions that pass the check should count. For now that's the family map, not conflict.
+5. Field: many accounts placed together, so their positions relate to each other. Distance means something, before-and-after becomes a path, and the field shows its own main axes, including any omission axis where whole kinds of case leave the child unheard. The design draft calls this step "from a table to a field". It needs dimensions that carry order, scope, and "absent" kept separate from "doesn't apply"; an analysis that finds the field's own axes (multiple correspondence analysis, as Bourdieu used); and more cases than the 27 read so far.
+
+So field data becomes field when enough readings sit together in one space that the space itself tells you something no single account could. "Dimensional Fields" names where the work is heading, not where it is now. That's also the bridge to the prize: the model needs a field it can move through, not a table it looks up.
+
+*context: after an experimental pillars chart was reordered along the flow (John kept everything vivify, toward the prize, and will link each process to generally accepted human values), John asked when field data becomes a field.*
+
+---
+
 ## 2026-12-19 — webfaces outside view folder
 
 Good name: it says what the folder is before anyone opens it. I've caught up the records: memory now points to `webfaces_outside_view/` for the set of five; the ledger has a new row for the rename, and the earlier row stays as it was, by the ledger rule; the README has a footer noting the rename, and its links are relative, so they all still work.
