@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — one writer at a time
+
+The handoff is the conversion: one agent's work turned into the next one's starting point. TURN.md, kept with the internal Dimensional Fields material, says who holds the turn, since when and for what; the one releasing writes what was done in plain words, the commits, what is left open, and anything mid-way that must wait for John; a log records each change of turn with John's word.
+
+Either Claude or Codex can work on the Dimensional Fields material, one at a time and flexibly, because there is one working tree and every text has one home. Trust in the work is equal for both; trust and secrecy are written down explicitly in an internal file beside it, and publishing stays with Claude Code.
+
+*context: after a review of the pillars along the flow (keep everything vivify, toward the prize), John set the direction: pillars is being reconstructed as the webface documentation is built, with distinct internal and external expression, a possible GitHub organization for the public side, and either agent able to work in the repository, not at the same time. Trimmed for the public inbox: access details are left out.*
+
+---
+
 ## 2026-12-19 — field data to field
 
 The short answer is that it hasn't happened yet. We have field data and a table of readings. A field in the full sense is the next stage, and it's designed but not built.
