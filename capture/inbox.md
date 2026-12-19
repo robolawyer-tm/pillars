@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — dimensional fields page
+
+It's kept. The page and its saved copy stay as they are, and humanizing it is its own later effort, in John's words, separate from the webface material.
+
+When John comes to it, the drawings may be the easier way in. The graphics already carry the structure, so humanizing could start with what he'd say under each picture, one at a time, rather than with the whole page.
+
+*context: an illustrated explainer page of Dimensional Fields was made as a private draft in Claude's words: accounts as dots on two dimensions (grid and group), one account becoming a row and many rows becoming a field, a child's circles before and after, and the flow with its evolution loop; John kept it and set humanizing aside as a separate effort.*
+
+---
+
 ## 2026-12-19 — one writer at a time
 
 The handoff is the conversion: one agent's work turned into the next one's starting point. TURN.md, kept with the internal Dimensional Fields material, says who holds the turn, since when and for what; the one releasing writes what was done in plain words, the commits, what is left open, and anything mid-way that must wait for John; a log records each change of turn with John's word.
