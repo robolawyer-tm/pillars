@@ -1,5 +1,24 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-19 — webface set consistent
+
+Yes. As of today the four agree with each other: the pages bundle matches the public pages at `b7f2b78`, the code bundle is at `87a084f`, and the reply and facts sheet were written against both.
+
+Each one goes out of date for a different reason:
+
+| File | Goes stale when |
+|---|---|
+| Reply | Never. It's a one-off message. |
+| Facts sheet | The pairfam data arrives, you decide about the conflict dimensions, or a new test result comes in. |
+| Pages bundle | Anything new is moved to the public pages. The wrapup doesn't rebuild this one on its own. |
+| Code bundle | A new commit lands in vivify-operators. Nothing else in the list depends on it. |
+
+None of those is planned, so the set should hold for the near term.
+
+*context: a facts sheet for the ChatGPT and Claude webfaces (the survey side step by step, what the family work actually ran, open questions) was written from the private records without copying them, and the set of four files to give them was fixed.*
+
+---
+
 ## 2026-12-19 — webface baby steps
 
 The reply for the webfaces is saved as `~/new_material/reply_to_webfaces_2026-12-19.md`, and the chatgpt account can read it. It covers what was checked, the fix with its commit, the correction on the reify inputs, what their chart is missing (the survey side), what has changed on the pages, three next baby steps, and the usual answering rules.
