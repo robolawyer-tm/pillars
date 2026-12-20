@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-20 — LOGOS field phase 1
+
+The Codex job for exit reasons is staged as fm_004. Codex gets 8 public accounts, shuffled with a recorded seed, and the 11 people our family map places as gone. For each person it reads the reason from the text (died, cut off, removed for safety, unstated) without seeing ours, and it can also answer "not gone". The key and the comparison stay private; a self-test on a copy of our own reasons scores a perfect match, as it should. With only 11 people the score will be rough: it shows whether the reasons hold up, not a precise figure.
+
+Phase 1 itself is done and public (vivify-operators 150364d): each person in the family map now has an id made in code from the role, the focal child is named by id, and anyone gone carries an exit reason. Two schemas are built from the operators' own vocabulary, one for any field and one for family court now, and an assembler turns each account's readings into a field file and checks it. The rerun of all 27 public family accounts lost no agreement with the stored blind maps, and every field file passes.
+
+*context: the LOGOS work split into two tracks, what applies to family court now and a generic LOGOS for fields not yet anchored (a new future_vivify folder); ChatGPT's 12-11 schema was adopted as the starting skeleton and phase 1 of the operator update ran as a restart exception on John's word. Trimmed for the public inbox: account and command details are left out.*
+
+---
+
 ## 2026-12-19 — dimensional fields page
 
 It's kept. The page and its saved copy stay as they are, and humanizing it is its own later effort, in John's words, separate from the webface material.
