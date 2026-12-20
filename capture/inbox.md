@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-20 — child's voice first
+
+I pushed d18bd3d to GitHub, so the phase 1 fixes from Codex's review are now public in vivify-operators. The code bundle the webfaces get is now one commit behind; the wrapup rebuilds it and refreshes the copy on the site.
+
+Still waiting: Codex's blind scoring of the voice-chain experiment, and John's word on the public sentence about the child's words.
+
+*context: after Codex's review of the LOGOS work, John set the child as the key focus. The fixes made the field file keep the child's own words and the narrator, name movers from the family map's own list, match people by whole words without guessing, and keep each bond's own effect; the family map was rerun with movers named from its list (no loss in agreement; fewer people matchable by role words). A frozen experiment then rebuilt 17 public accounts with and without a coded record of how the child's word travelled, through whom, whether it was believed and how much it counted, for a blind scoring by Codex. Trimmed for the public inbox: commands and account details are left out.*
+
+---
+
 ## 2026-12-20 — where the LOGOS material is
 
 The new LOGOS material is in four places.
