@@ -1,5 +1,20 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-20 — where the LOGOS material is
+
+The new LOGOS material is in four places.
+
+1. The thinking, Claude's view (dimensional-fields drafts, new ideas): the better-LOGOS draft in two parts (family court now; future fields), the family-court to-do with the field schema at the top, and the pillars chart along the flow with its empty human-value column.
+2. The schema design record (dimensional-fields drafts, editing, logos_field): what family court uses now and why, the three-phase operator plan with phase 1's status, the first six registry entries, and the first builder, checker and examples.
+3. The live code (vivify-operators, public, 150364d): the family map with person ids, the focal child's id and exit reasons; build_logos_field.py writing the two schemas (any field; family court now) into config; logos_field.py assembling and checking field files; and its tests.
+4. The generic track, for fields not yet anchored (dimensional-fields, future_vivify): what belongs there, when a field counts as anchored, and the generic LOGOS to-do.
+
+The webface facts sheet was updated the same day with the LOGOS field. The outside sources stay where they came in; the private run records stay private.
+
+*context: after phase 1 of the LOGOS field (ids and exit reasons, schemas, assembler, the rerun with no loss) and an update of the facts sheet for the webfaces, John asked where the new LOGOS material lives. Trimmed for the public inbox: private paths are left out.*
+
+---
+
 ## 2026-12-20 — LOGOS field phase 1
 
 The Codex job for exit reasons is staged as fm_004. Codex gets 8 public accounts, shuffled with a recorded seed, and the 11 people our family map places as gone. For each person it reads the reason from the text (died, cut off, removed for safety, unstated) without seeing ours, and it can also answer "not gone". The key and the comparison stay private; a self-test on a copy of our own reasons scores a perfect match, as it should. With only 11 people the score will be rough: it shows whether the reasons hold up, not a precise figure.
