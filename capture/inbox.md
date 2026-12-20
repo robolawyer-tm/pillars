@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-20 — voice chain result
+
+Yes. Wrap up first, then take the Codex material in a fresh session: this session is very long, and a new one starts with full room for a lot of material.
+
+The result being saved: judged by the rules fixed before the run, giving the rebuild a coded record of how a child's word travelled (the form of the words, the channel, who relayed them, whether they were believed, how much they counted) did not help, and did some harm. On the nine accounts that had lost a carrier, the carrier came back in one more account with the chain (6 against 5); on the eight controls it was kept in two fewer (6 against 8); and the rebuilds invented more (about 3.4 against 2.9 added details each). It helped in two accounts where the chain named the person the word passed through, and got worse in one. Entries without a label saying which word they concerned were joined into one story, and codes about belief and weight were written as findings. Lessons: one rebuild per account cannot separate an effect this small from the rebuild's own variation; the prose step needs wording rules for interpretive codes; chain entries need a word label; and the voice chain as a reading still needs a direct test, without a prose rebuild.
+
+*context: a frozen experiment rebuilt 17 public family accounts with and without a coded voice chain and had Codex score them blind; the session ends with new material from Codex waiting for a fresh session. Trimmed for the public inbox: commands and private paths are left out.*
+
+---
+
 ## 2026-12-20 — child's voice first
 
 I pushed d18bd3d to GitHub, so the phase 1 fixes from Codex's review are now public in vivify-operators. The code bundle the webfaces get is now one commit behind; the wrapup rebuilds it and refreshes the copy on the site.
