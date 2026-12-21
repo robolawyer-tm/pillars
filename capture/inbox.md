@@ -1,5 +1,15 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-20 — everybody benefits, nothing forced
+
+Published today on the Dimensional Fields pages: restoration in three parts (restoring the relationship itself, continuing what it carried, and making up for what cannot return), in John's words: the work models beneficial outcomes from crisis material, where everybody benefits; nothing is forced, and where a separation protects a child, the child's safety is part of everybody benefiting. Beside the finding on parents' suicidal thoughts, a short note before it and a crisis-support line after it. Earlier the same day: a corrected sentence on children's words (the readings record them; how they reached the court is not yet read).
+
+The prize draft now opens with the beneficial flow, read from the sparsest level down: the aim, the values, the model, filling, reading, the material; each level serves the one above it, and work that serves none is parked. Filling conflicting or missing material with the operators is the direction: the operators read how each source sees, which is what filling needs.
+
+*context: a long research day with Codex's and the webfaces' input: a voice-chain reading test on invented passages (both readers missed the same items, pointing at the test's design, and both were perfect on safety, corrections and influence), a first omissions experiment on invented data, and a writer's rule that keeps judgements with whoever made them. Trimmed for the public inbox.*
+
+---
+
 ## 2026-12-20 — voice chain result
 
 Yes. Wrap up first, then take the Codex material in a fresh session: this session is very long, and a new one starts with full room for a lot of material.
