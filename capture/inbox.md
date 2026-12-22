@@ -1,5 +1,18 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-21 — recaps in config
+
+That line comes from Claude Code itself, not from our work. It's a hint about a "recap" feature: when you come back to a session after a while, or after a long stretch of work, Claude Code can show a short summary of what happened, so you can pick up the thread. The hint tells you that if you don't want those summaries, you can switch them off in `/config`.
+
+- **Keep it on** if the summaries help you get your bearings after a break. That's the "getting back your own understanding" problem ChatGPT raised, done here by the tool.
+- **Turn it off** if it's just noise. Type `/config` and look for the recap setting.
+
+Turning it off changes nothing in the project, only what Claude Code shows you.
+
+*context: a session that handed the working turn to Codex and back, drafted reify's possibility / prediction / benefit-seen split, and reran the omissions experiment on invented data (a sampling margin repairs the earlier edge failure); it closed on a question about a Claude Code interface hint.*
+
+---
+
 ## 2026-12-20 — everybody benefits, nothing forced
 
 Published today on the Dimensional Fields pages: restoration in three parts (restoring the relationship itself, continuing what it carried, and making up for what cannot return), in John's words: the work models beneficial outcomes from crisis material, where everybody benefits; nothing is forced, and where a separation protects a child, the child's safety is part of everybody benefiting. Beside the finding on parents' suicidal thoughts, a short note before it and a crisis-support line after it. Earlier the same day: a corrected sentence on children's words (the readings record them; how they reached the court is not yet read).
