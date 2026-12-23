@@ -1,5 +1,17 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-23 — rabbit ears engages readers
+
+That makes sense. Dropping the horseshoe removed the part of the idea that was hardest to defend. What's left lines up with well-established work: Bateson's escalation, the conflict spiral, the middle thinning under pressure. Laying it over existing theory gives a model something solid to reason with rather than an idea to agree with.
+
+One thing worth keeping in view: their approval shows the idea is well argued, not that it holds. The test is still in the data. Recording the reasons people give for their acts, counting the declined cases, and a random sample for the population shape are what would show whether it holds for real families.
+
+Since it engages them so well, rabbit ears could also be a good first topic when you start the webfaces in earnest. Give each one the theory check separately and compare what they make of it. Keeping their views independent makes their agreement worth more.
+
+*context: John noted that rabbit ears, his picture of conflict thinning the middle of a population, is popular with every outside AI reader, especially since the horseshoe explanation was set aside and the idea was grounded in existing theory.*
+
+---
+
 ## 2026-12-23 — blind checks stay blind
 
 Codex keeps the research material John opened to it in November, and blind checks stay blind by a check before each job: before any blind reading is staged, Claude Code confirms that none of its accounts appear in material Codex has already seen, and picks others if they do. John's reason: there is no critical information yet; the rule is to be revisited before any client or un-anonymized data arrives.
