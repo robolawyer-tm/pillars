@@ -1,5 +1,13 @@
 # Inbox — captured inferences and project ideas
 
+## 2026-12-23 — blind checks stay blind
+
+Codex keeps the research material John opened to it in November, and blind checks stay blind by a check before each job: before any blind reading is staged, Claude Code confirms that none of its accounts appear in material Codex has already seen, and picks others if they do. John's reason: there is no critical information yet; the rule is to be revisited before any client or un-anonymized data arrives.
+
+*context: a two-day session that made the chart of the work the project's own and checked against the code, gave every outside reader one shared set with a what's-new page, closed two privacy gaps found by an outside audit, marked a public result that no longer reproduces, refreshed Codex's copy of the code, and added a note for Codex and the webface update to every wrapup. Trimmed for the public inbox: access and permission details are left out.*
+
+---
+
 ## 2026-12-21 — recaps in config
 
 That line comes from Claude Code itself, not from our work. It's a hint about a "recap" feature: when you come back to a session after a while, or after a long stretch of work, Claude Code can show a short summary of what happened, so you can pick up the thread. The hint tells you that if you don't want those summaries, you can switch them off in `/config`.
